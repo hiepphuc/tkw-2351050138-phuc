@@ -1,15 +1,59 @@
-<section class="mx-auto w-full max-w-6xl px-5 py-20">
-  <div class="text-center mb-10">
-    <h2 class="text-3xl font-bold">Bảng giá & Tính năng</h2>
-  </div>
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Bảng giá - Landwind</title>
+  <link href="./dist/output.css" rel="stylesheet">
+</head>
+<body class="font-body text-ink antialiased dark:bg-surface-dark dark:text-ink-invert">
 
-  <div class="block md:hidden text-sm text-muted mb-3 italic text-center animate-pulse">
-    &larr; Vuốt ngang bảng để xem chi tiết &rarr;
-  </div>
+  <header class="border-b border-line">...</header>
+  <main id="main">
+    <section class="section">
+      <div class="text-center mb-10">
+        <h1 class="font-display text-4xl font-extrabold mb-4 text-ink dark:text-ink-invert">Pricing & FAQ</h1>
+        <p class="text-lg text-muted">Chọn gói phù hợp nhất với quy mô doanh nghiệp của bạn.</p>
+      </div>
 
-  <!-- Bọc bảng bằng overflow-x-auto để cuộn ngang -->
-  <div class="overflow-x-auto w-full pb-4">
-    <table class="w-full min-w-[700px] text-left border-collapse">
-    </table>
-  </div>
-</section>
+      <div class="block md:hidden text-sm text-brand-600 font-medium mb-3 italic text-center animate-pulse">
+        &larr; Vuốt ngang bảng để xem chi tiết các gói &rarr;
+      </div>
+
+      <div class="overflow-x-auto w-full border border-line dark:border-line-invert rounded-xl shadow-sm">
+        <table class="w-full min-w-[800px] text-left border-collapse">
+          <thead class="bg-gray-50 dark:bg-gray-800 border-b border-line dark:border-line-invert text-ink dark:text-ink-invert">
+            <tr>
+              <th class="p-5 font-bold w-1/4">Tính năng</th>
+              <th class="p-5 font-bold text-center w-1/4">Starter <br><span class="text-brand-600">$49/tháng</span></th>
+              <th class="p-5 font-bold text-center w-1/4">Company <br><span class="text-brand-600">$99/tháng</span></th>
+              <th class="p-5 font-bold text-center w-1/4">Enterprise <br><span class="text-brand-600">$499/tháng</span></th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-line dark:divide-line-invert text-muted">
+            <tr>
+              <td class="p-5 font-medium text-ink dark:text-ink-invert">Team size</td>
+              <td class="p-5 text-center">1 developer</td>
+              <td class="p-5 text-center">10 developers</td>
+              <td class="p-5 text-center">100+ developers</td>
+            </tr>
+            <tr>
+              <td class="p-5 font-medium text-ink dark:text-ink-invert">Premium support</td>
+              <td class="p-5 text-center">6 months</td>
+              <td class="p-5 text-center">24 months</td>
+              <td class="p-5 text-center">36 months</td>
+            </tr>
+            <tr>
+              <td class="p-5 font-medium text-ink dark:text-ink-invert">Free updates</td>
+              <td class="p-5 text-center">6 months</td>
+              <td class="p-5 text-center">24 months</td>
+              <td class="p-5 text-center">36 months</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>...</footer>
+  </body>
+</html>
