@@ -1,65 +1,95 @@
 <!DOCTYPE html>
 <html lang="vi">
+
 <head>
   <meta charset="UTF-8">
   <title>Liên hệ - Landwind</title>
   <link href="./dist/output.css" rel="stylesheet">
 </head>
-<body class="font-body antialiased">
-  
-  <main id="main" class="section max-w-2xl">
-    <h1 class="font-display text-3xl font-extrabold mb-8">Liên hệ với chúng tôi</h1>
-    
-    <form action="#" method="POST" class="card space-y-6">
-      <div>
-        <label class="field-label" for="ho-ten">
-          Họ và tên <span class="text-red-600" aria-hidden="true">*</span>
-        </label>
-        <input class="field-input" id="ho-ten" name="hoTen" type="text" required autocomplete="name" />
+
+<body class="font-body text-ink antialiased dark:bg-surface-dark dark:text-ink-invert">
+
+  <header class="border-b border-line">...</header>
+
+  <main id="main">
+    <section class="section max-w-3xl">
+      <div class="text-center mb-10">
+        <h1 class="font-display text-4xl font-extrabold mb-4 text-ink dark:text-ink-invert">Contact Us</h1>
+        <p class="text-lg text-muted">Gửi yêu cầu của bạn, chúng tôi sẽ phản hồi sớm nhất có thể.</p>
       </div>
 
-      <div>
-        <label class="field-label" for="email">
-          Email liên hệ <span class="text-red-600" aria-hidden="true">*</span>
-        </label>
-        <input class="field-input" id="email" name="email" type="email" required autocomplete="email" />
-      </div>
+      <form action="#" method="POST"
+        class="flex flex-col gap-6 bg-white dark:bg-gray-800 p-6 sm:p-8 rounded-xl border border-line dark:border-line-invert shadow-sm">
 
-      <div>
-        <label class="field-label" for="dien-thoai">
-          Số điện thoại <span class="text-red-600" aria-hidden="true">*</span>
-        </label>
-        <input class="field-input" id="dien-thoai" name="dienThoai" type="tel" required 
-               pattern="0[0-9]{9}" autocomplete="tel" inputmode="numeric" 
-               aria-describedby="dien-thoai-hint dien-thoai-error" />
-        <p class="mt-1.5 text-xs text-muted" id="dien-thoai-hint">Chúng tôi gọi qua số này, không nhắn tin quảng cáo.</p>
-        <p class="field-error" id="dien-thoai-error" role="alert"></p>
-      </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <div class="flex flex-col gap-2">
+            <label for="frm-name" class="font-medium text-ink dark:text-ink-invert">1. Họ và tên</label>
+            <input type="text" id="frm-name" name="fullName" placeholder="Nhập tên của bạn" required
+              class="p-3 border border-line dark:border-line-invert rounded-lg bg-gray-50 dark:bg-gray-700 outline-none focus:ring-2 focus:ring-brand-600 focus:border-brand-600">
+          </div>
 
-      <div>
-        <label class="field-label" for="chu-de">Chủ đề hỗ trợ</label>
-        <select class="field-input" id="chu-de" name="chuDe">
-          <option value="tu-van">Tư vấn mua hàng</option>
-          <option value="ky-thuat">Hỗ trợ kỹ thuật</option>
-          <option value="khac">Khác</option>
-        </select>
-      </div>
+          <div class="flex flex-col gap-2">
+            <label for="frm-email" class="font-medium text-ink dark:text-ink-invert">2. Địa chỉ Email</label>
+            <input type="email" id="frm-email" name="emailAddress" placeholder="name@company.com" required
+              class="p-3 border border-line dark:border-line-invert rounded-lg bg-gray-50 dark:bg-gray-700 outline-none focus:ring-2 focus:ring-brand-600 focus:border-brand-600">
+          </div>
+        </div>
 
-      <div>
-        <label class="field-label" for="noi-dung">Nội dung chi tiết</label>
-        <textarea class="field-input" id="noi-dung" name="noiDung" rows="4"></textarea>
-      </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <div class="flex flex-col gap-2">
+            <label for="frm-phone" class="font-medium text-ink dark:text-ink-invert">3. Số điện thoại</label>
+            <input type="tel" id="frm-phone" name="phoneNumber" placeholder="090 123 4567"
+              class="p-3 border border-line dark:border-line-invert rounded-lg bg-gray-50 dark:bg-gray-700 outline-none focus:ring-2 focus:ring-brand-600 focus:border-brand-600">
+          </div>
 
-      <div class="flex items-start gap-3">
-        <input type="checkbox" id="dong-y" name="dongY" required class="mt-1" />
-        <label for="dong-y" class="text-sm text-muted">
-          Tôi đồng ý với chính sách bảo mật thông tin của Landwind.
-        </label>
-      </div>
+          <div class="flex flex-col gap-2">
+            <label for="frm-size" class="font-medium text-ink dark:text-ink-invert">4. Quy mô công ty</label>
+            <input type="number" id="frm-size" name="companySize" placeholder="Số nhân viên" min="1"
+              class="p-3 border border-line dark:border-line-invert rounded-lg bg-gray-50 dark:bg-gray-700 outline-none focus:ring-2 focus:ring-brand-600 focus:border-brand-600">
+          </div>
+        </div>
 
-      <button type="submit" class="btn btn-primary w-full">Gửi yêu cầu</button>
-    </form>
+        <div class="flex flex-col gap-2">
+          <span class="font-medium text-ink dark:text-ink-invert">5. Bạn cần hỗ trợ mảng nào?</span>
+          <div class="flex flex-wrap gap-6 mt-1">
+            <div class="flex items-center gap-2">
+              <input type="radio" id="need-sales" name="supportNeed" value="sales"
+                class="w-4 h-4 text-brand-600 focus:ring-brand-600">
+              <label for="need-sales" class="text-muted">Tư vấn mua hàng (Sales)</label>
+            </div>
+            <div class="flex items-center gap-2">
+              <input type="radio" id="need-tech" name="supportNeed" value="tech"
+                class="w-4 h-4 text-brand-600 focus:ring-brand-600">
+              <label for="need-tech" class="text-muted">Lỗi kỹ thuật (Tech)</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-2 mt-2">
+          <label for="frm-message" class="font-medium text-ink dark:text-ink-invert">Chi tiết yêu cầu</label>
+          <textarea id="frm-message" name="message" rows="4"
+            placeholder="Hãy cho chúng tôi biết bạn đang gặp vấn đề gì..."
+            class="p-3 border border-line dark:border-line-invert rounded-lg bg-gray-50 dark:bg-gray-700 outline-none focus:ring-2 focus:ring-brand-600 focus:border-brand-600"></textarea>
+        </div>
+
+        <div class="flex items-start gap-3 mt-2">
+          <input type="checkbox" id="frm-terms" name="acceptTerms" required
+            class="mt-1 w-4 h-4 text-brand-600 rounded focus:ring-brand-600 border-line">
+          <label for="frm-terms" class="text-muted text-sm">
+            6. Bằng việc đánh dấu vào ô này, bạn đồng ý với các <a href="#" class="text-brand-600 hover:underline">Điều
+              khoản bảo mật</a> của chúng tôi.
+          </label>
+        </div>
+
+        <button type="submit" class="btn-primary w-full py-3 mt-2 text-base">
+          Send message
+        </button>
+      </form>
+    </section>
   </main>
 
+  <footer>...</footer>
+
 </body>
+
 </html>
