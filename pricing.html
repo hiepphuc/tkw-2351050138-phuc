@@ -3,6 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <title>Bảng giá - Landwind</title>
+  <script>
+  (function() {
+    const saved = localStorage.getItem("theme");
+    const dark = saved ? saved === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+    document.documentElement.classList.toggle("dark", dark);
+  })();
+</script>
   <link href="./dist/output.css" rel="stylesheet">
 </head>
 <body class="font-body text-ink antialiased dark:bg-surface-dark dark:text-ink-invert">
