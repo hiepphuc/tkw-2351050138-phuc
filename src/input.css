@@ -35,4 +35,11 @@
   .field-label { @apply mb-1.5 block text-sm font-medium text-ink dark:text-ink-invert; }
   .field-input { @apply block w-full rounded-lg border border-line bg-surface p-2.5 text-ink outline-none focus:border-brand-600 focus:ring-1 focus:ring-brand-600 dark:border-line-invert dark:bg-surface-dark dark:text-ink-invert dark:focus:border-brand-600; }
   .field-error { @apply mt-1.5 text-xs text-red-600 empty:hidden; }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-brand-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-brand-700 transition-colors;
+  }
+  
+  .section {
+    @apply mx-auto w-full max-w-6xl px-5 py-24;
+  }
 }
