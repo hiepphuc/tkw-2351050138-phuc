@@ -15,12 +15,13 @@
 </head>
 
 <body class="font-body text-ink antialiased">
-  <div id="nav-sentinel"></div>
   <!-- 1. Navbar -->
-  <header id="header" class="border-b border-line">
-    <nav aria-label="Điều hướng chính" class="mx-auto flex w-full max-w-6xl items-center justify-between px-5 py-4">
-      <a href="/" class="flex items-center gap-2 font-display text-xl font-bold">
-        <!-- logo landwind -->
+  <div id="nav-sentinel"></div>
+  <header id="header"
+    class="border-b border-line sticky top-0 z-40 transition-all duration-300 bg-white dark:bg-surface-dark">
+    <nav aria-label="Điều hướng chính"
+      class="mx-auto flex w-full max-w-6xl items-center justify-between px-5 py-4 relative">
+      <a href="/" class="flex items-center gap-2 font-display text-xl font-bold dark:text-ink-invert">
         <svg width="30" height="33" viewBox="0 0 30 33" fill="none" xmlns="http://www.w3.org/2000/svg">
           <mask id="mask0_1_16014" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="30"
             height="33">
@@ -74,21 +75,47 @@
             </linearGradient>
           </defs>
         </svg>
+        <span class="w-8 h-8 bg-brand-600 rounded-full inline-block"></span>
         Landwind
       </a>
-      <ul class="hidden items-center gap-8 font-medium lg:flex">
+
+      <!-- Menu Desktop -->
+      <ul class="hidden items-center gap-8 font-medium lg:flex dark:text-ink-invert">
         <li><a href="#company" class="hover:text-brand-600">Company</a></li>
         <li><a href="#marketplace" class="hover:text-brand-600">Marketplace</a></li>
         <li><a href="#features" class="hover:text-brand-600">Features</a></li>
         <li><a href="#team" class="hover:text-brand-600">Team</a></li>
-        <li><a href="#contact" class="hover:text-brand-600">Contact</a></li>
+        <li><a href="./contact.html" class="hover:text-brand-600">Contact</a></li>
       </ul>
+
       <div class="flex items-center gap-4">
-        <a href="/login" class="hidden font-medium hover:text-brand-600 lg:block">Log in</a>
+        <!-- Nút Dark Mode -->
+        <button id="theme-toggle" role="switch" aria-checked="false" aria-label="Bật chế độ tối"
+          class="p-2 text-muted hover:bg-gray-100 dark:hover:bg-gray-800 rounded-lg">
+          🌙
+        </button>
+
+        <a href="/login" class="hidden font-medium hover:text-brand-600 lg:block dark:text-ink-invert">Log in</a>
         <button
-          class="inline-flex items-center justify-center gap-2 rounded-lg bg-brand-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-brand-700">
+          class="hidden lg:inline-flex items-center justify-center gap-2 rounded-lg bg-brand-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-brand-700">
           Get started
         </button>
+
+        <button id="menu-toggle" aria-expanded="false" aria-label="Mở menu"
+          class="lg:hidden p-2 text-ink dark:text-ink-invert">
+          ☰
+        </button>
+      </div>
+
+      <!-- Mobile Menu Container -->
+      <div id="mobile-menu"
+        class="hidden absolute top-full left-0 w-full bg-white dark:bg-surface-dark border-b border-line p-5 shadow-lg lg:hidden">
+        <ul class="flex flex-col gap-4 font-medium dark:text-ink-invert">
+          <li><a href="#company" class="block hover:text-brand-600">Company</a></li>
+          <li><a href="#marketplace" class="block hover:text-brand-600">Marketplace</a></li>
+          <li><a href="./pricing.html" class="block hover:text-brand-600">Pricing</a></li>
+          <li><a href="./contact.html" class="block hover:text-brand-600">Contact</a></li>
+        </ul>
       </div>
     </nav>
   </header>

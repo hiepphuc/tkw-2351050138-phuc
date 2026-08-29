@@ -1,25 +1,41 @@
 <!DOCTYPE html>
 <html lang="vi">
+
 <head>
   <meta charset="UTF-8">
   <title>Bảng giá - Landwind</title>
   <script>
-  (function() {
-    const saved = localStorage.getItem("theme");
-    const dark = saved ? saved === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
-    document.documentElement.classList.toggle("dark", dark);
-  })();
-</script>
+    (function () {
+      const saved = localStorage.getItem("theme");
+      const dark = saved ? saved === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.classList.toggle("dark", dark);
+    })();
+  </script>
   <link href="./dist/output.css" rel="stylesheet">
 </head>
+
 <body class="font-body text-ink antialiased dark:bg-surface-dark dark:text-ink-invert">
 
-  <header class="border-b border-line">...</header>
+  <!-- COPY COMPONENT HEADER VÀO ĐÂY -->
+
   <main id="main">
-    <section class="section">
+    <!-- Thêm class reveal-item để kích hoạt IntersectionObserver lộ dần -->
+    <section class="max-w-6xl mx-auto px-5 py-24 reveal-item">
       <div class="text-center mb-10">
         <h1 class="font-display text-4xl font-extrabold mb-4 text-ink dark:text-ink-invert">Pricing & FAQ</h1>
         <p class="text-lg text-muted">Chọn gói phù hợp nhất với quy mô doanh nghiệp của bạn.</p>
+      </div>
+
+      <!-- Công tắc giá Tháng/Năm chuẩn a11y -->
+      <div class="flex items-center justify-center gap-3 mb-10">
+        <span class="font-medium text-ink dark:text-ink-invert">Hàng tháng</span>
+        <button id="pricing-toggle" role="switch" aria-checked="false" aria-label="Đổi gói thanh toán"
+          class="w-14 h-7 bg-gray-300 dark:bg-gray-600 aria-checked:bg-brand-600 rounded-full relative transition-colors outline-none focus:ring-2 focus:ring-brand-600">
+          <span
+            class="block w-5 h-5 bg-white rounded-full transition-transform translate-x-1 aria-checked:translate-x-8 mt-1"></span>
+        </button>
+        <span class="font-medium text-ink dark:text-ink-invert">Hàng năm <span
+            class="text-xs text-green-700 bg-green-100 px-2 py-0.5 rounded-full ml-1">-20%</span></span>
       </div>
 
       <div class="block md:hidden text-sm text-brand-600 font-medium mb-3 italic text-center animate-pulse">
@@ -28,12 +44,23 @@
 
       <div class="overflow-x-auto w-full border border-line dark:border-line-invert rounded-xl shadow-sm">
         <table class="w-full min-w-[800px] text-left border-collapse">
-          <thead class="bg-gray-50 dark:bg-gray-800 border-b border-line dark:border-line-invert text-ink dark:text-ink-invert">
+          <thead
+            class="bg-gray-50 dark:bg-gray-800 border-b border-line dark:border-line-invert text-ink dark:text-ink-invert">
             <tr>
               <th class="p-5 font-bold w-1/4">Tính năng</th>
-              <th class="p-5 font-bold text-center w-1/4">Starter <br><span class="text-brand-600">$49/tháng</span></th>
-              <th class="p-5 font-bold text-center w-1/4">Company <br><span class="text-brand-600">$99/tháng</span></th>
-              <th class="p-5 font-bold text-center w-1/4">Enterprise <br><span class="text-brand-600">$499/tháng</span></th>
+              <th class="p-5 font-bold text-center w-1/4">Starter <br>
+                <!-- Dữ liệu giá được lưu trong data-attributes -->
+                <span class="text-brand-600 text-xl" data-price data-monthly="890000" data-yearly="8544000">890.000
+                  ₫</span>
+              </th>
+              <th class="p-5 font-bold text-center w-1/4">Company <br>
+                <span class="text-brand-600 text-xl" data-price data-monthly="1500000" data-yearly="14400000">1.500.000
+                  ₫</span>
+              </th>
+              <th class="p-5 font-bold text-center w-1/4">Enterprise <br>
+                <span class="text-brand-600 text-xl" data-price data-monthly="4900000" data-yearly="47040000">4.900.000
+                  ₫</span>
+              </th>
             </tr>
           </thead>
           <tbody class="divide-y divide-line dark:divide-line-invert text-muted">
@@ -43,18 +70,6 @@
               <td class="p-5 text-center">10 developers</td>
               <td class="p-5 text-center">100+ developers</td>
             </tr>
-            <tr>
-              <td class="p-5 font-medium text-ink dark:text-ink-invert">Premium support</td>
-              <td class="p-5 text-center">6 months</td>
-              <td class="p-5 text-center">24 months</td>
-              <td class="p-5 text-center">36 months</td>
-            </tr>
-            <tr>
-              <td class="p-5 font-medium text-ink dark:text-ink-invert">Free updates</td>
-              <td class="p-5 text-center">6 months</td>
-              <td class="p-5 text-center">24 months</td>
-              <td class="p-5 text-center">36 months</td>
-            </tr>
           </tbody>
         </table>
       </div>
@@ -62,6 +77,8 @@
   </main>
 
   <footer></footer>
+  <!-- Khởi động duy nhất 1 điểm cuối body -->
   <script type="module" src="./js/main.js"></script>
-  </body>
+</body>
+
 </html>
