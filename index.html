@@ -155,6 +155,76 @@
       </div>
     </section>
 
+    <!-- ACCORDION FAQ -->
+    <section class="max-w-3xl mx-auto px-5 py-24 reveal-item">
+      <h2 class="text-3xl font-bold text-center mb-10 dark:text-ink-invert">Câu hỏi thường gặp</h2>
+      <div id="faq" class="flex flex-col gap-4">
+
+        <div class="border border-line dark:border-line-invert rounded-lg bg-gray-50 dark:bg-gray-800">
+          <button data-faq-trigger aria-expanded="false"
+            class="flex items-center justify-between w-full p-5 font-bold text-left outline-none focus:ring-2 focus:ring-brand-600 rounded-lg dark:text-ink-invert">
+            <span>Event Delegation là gì?</span>
+            <span class="text-2xl transition-transform duration-200">+</span>
+          </button>
+          <div class="hidden p-5 pt-0 text-muted dark:text-gray-400">
+            Là kỹ thuật gán duy nhất 1 Listener cho thằng cha (container), thay vì gán hàng tá Listener cho từng nút
+            con. Rất tiết kiệm bộ nhớ!
+          </div>
+        </div>
+
+        <div class="border border-line dark:border-line-invert rounded-lg bg-gray-50 dark:bg-gray-800">
+          <button data-faq-trigger aria-expanded="false"
+            class="flex items-center justify-between w-full p-5 font-bold text-left outline-none focus:ring-2 focus:ring-brand-600 rounded-lg dark:text-ink-invert">
+            <span>Tại sao script Dark mode đặt trên thẻ Head?</span>
+            <span class="text-2xl transition-transform duration-200">+</span>
+          </button>
+          <div class="hidden p-5 pt-0 text-muted dark:text-gray-400">
+            Để chặn hiện tượng nháy trắng (FOUC). Nếu để cuối body, màn hình sẽ trắng xóa 1s rồi mới chuyển đen.
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SLIDER CẢM NHẬN -->
+    <section class="max-w-5xl mx-auto px-5 py-24 reveal-item">
+      <h2 class="text-3xl font-bold text-center mb-10 dark:text-ink-invert">Khách hàng nói gì?</h2>
+
+      <div id="testimonial-slider" class="overflow-hidden relative w-full rounded-2xl bg-brand-50 dark:bg-gray-800"
+        tabindex="0">
+        <div id="slider-track" class="flex transition-transform duration-500 ease-out w-full">
+
+          <div class="slide-item w-full flex-shrink-0 p-12 text-center flex flex-col justify-center">
+            <p class="text-2xl italic text-ink dark:text-ink-invert">"Giao diện đáp ứng xuất sắc mọi tiêu chuẩn a11y."
+            </p>
+            <h4 class="mt-6 font-bold text-brand-600">- Giảng viên Web</h4>
+          </div>
+
+          <div class="slide-item w-full flex-shrink-0 p-12 text-center flex flex-col justify-center" inert>
+            <p class="text-2xl italic text-ink dark:text-ink-invert">"JS Module hóa rất gọn gàng và dễ bảo trì."</p>
+            <h4 class="mt-6 font-bold text-brand-600">- Dev Team</h4>
+          </div>
+
+        </div>
+
+        <!-- Nút điều khiển -->
+        <button id="slider-prev" aria-label="Lùi lại"
+          class="absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-white dark:bg-gray-700 rounded-full shadow hover:bg-gray-100 flex items-center justify-center dark:text-white">
+          &larr;
+        </button>
+        <button id="slider-next" aria-label="Đi tiếp"
+          class="absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-white dark:bg-gray-700 rounded-full shadow hover:bg-gray-100 flex items-center justify-center dark:text-white">
+          &rarr;
+        </button>
+      </div>
+    </section>
+
+    <!-- Nút Lên đầu trang -->
+    <button id="btn-back-to-top" aria-label="Lên đầu trang"
+      class="hidden fixed bottom-8 right-8 p-4 bg-brand-600 text-white rounded-full shadow-lg hover:bg-brand-700 transition-colors z-50 focus:ring-4 focus:ring-brand-300">
+      &uarr;
+    </button>
+
     <!-- 3. Logo khách hàng -->
     <section class="mx-auto w-full max-w-6xl px-5 py-20">
       <h2 id="logo-title" class="sr-only">Khách hàng của chúng tôi</h2>
